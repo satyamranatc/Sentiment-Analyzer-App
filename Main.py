@@ -1,8 +1,7 @@
 import streamlit as st
 import pandas as pd
 
-import nltk
-nltk.download('punkt') 
+
 from textblob import TextBlob
 from textblob.sentiments import NaiveBayesAnalyzer
 
